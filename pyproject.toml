@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-lab"
+version = "0.1.0"
+description = "A LangGraph-ready multi-agent strategy brief generator with deterministic offline mode."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Mokshith Kumar" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+langchain = [
+  "langgraph>=0.2.70",
+  "langchain>=0.3.20",
+  "langchain-core>=0.3.40",
+  "langchain-openai>=0.2.14",
+  "python-dotenv>=1.0.1"
+]
+dev = [
+  "pytest>=8.3.0"
+]
+
+[project.scripts]
+multi-agent-lab = "multi_agent_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

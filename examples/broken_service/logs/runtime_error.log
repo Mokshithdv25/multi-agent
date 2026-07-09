@@ -1,0 +1,10 @@
+2026-06-11T09:14:22Z deploy.runner ERROR production smoke test failed
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 8, in build_checkout_summary
+    subtotal = orders.calculate_total(items)
+               ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'orders' has no attribute 'calculate_total'
+
+GitHub Action: deploy-production
+Failing check: tests/test_app.py::test_build_checkout_summary
+Service: checkout-api

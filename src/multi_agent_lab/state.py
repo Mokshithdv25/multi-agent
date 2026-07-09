@@ -50,6 +50,21 @@ class WorkflowState(TypedDict, total=False):
     run_id: str
     request: str
     context: str
+    source_repo_path: str
+    repo_path: str
+    alert: str
+    error_log: str
+    inspected_files: dict[str, str]
+    diagnosis: str
+    patch_plan: str
+    patch_diff: str
+    test_status: str
+    test_output: str
+    pr_url: str
+    pr_markdown: str
+    repair_attempts: int
+    max_repair_attempts: int
+    healing_status: str
     route_plan: str
     plan: str
     research: str

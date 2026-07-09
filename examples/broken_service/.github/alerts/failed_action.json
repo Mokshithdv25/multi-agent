@@ -1,0 +1,10 @@
+{
+  "workflow": "deploy-production",
+  "run_id": "gh-918273",
+  "branch": "main",
+  "commit": "b7f42d1",
+  "status": "failure",
+  "failing_job": "production-smoke-test",
+  "log_ref": "logs/runtime_error.log",
+  "repository": "checkout-api"
+}

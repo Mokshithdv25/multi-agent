@@ -1,4 +1,4 @@
-"""Multi-Agent Lab package."""
+"""Self-healing DevOps workflow package."""
 
 __all__ = ["__version__"]
 
